@@ -1,2 +1,3 @@
-# mini-smart-home-lfa1
-Automated issue comment bot repository for mini smart home
+# Mini Smart Home Lfa1
+
+Automated issue comment bot repository.
